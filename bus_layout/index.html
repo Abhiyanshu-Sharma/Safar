@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safar - Bus Layout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div style="margin-bottom: 12px;">
+    <label for="layout-select">Bus Layout: </label>
+    <select id="layout-select">
+      <option value="2x2-seater">2x2 Seater (Single Deck)</option>
+      <option value="3x2-seater">3x2 Seater (Single Deck)</option>
+      <option value="2x1-sleeper">2x1 Seater-cum-Sleeper (Double Deck)</option>
+      <option value="1x1-maharaja">1x1 Maharaja Sleeper (Double Deck)</option>
+    </select>
+  </div>
+
+  <p id="selected-info">Selected seats: None</p>
+
+  <div id="bus-container"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
