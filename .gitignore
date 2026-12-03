@@ -1,0 +1,26 @@
+# --- Spring Boot / Maven ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+*.class
+
+# --- STS / Eclipse / VS Code ---
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+.vscode/
+
+# --- Node / Demo Prototype ---
+node_modules/
+npm-debug.log*
+.env
+
+# --- OS & Logs ---
+.DS_Store
+Thumbs.db
+*.log
